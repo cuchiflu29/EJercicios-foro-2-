@@ -1,0 +1,14 @@
+/home/eddyjr/Documentos/Clase 27.08.2025/ifl/bin/Debug/net8.0/ifl
+/home/eddyjr/Documentos/Clase 27.08.2025/ifl/bin/Debug/net8.0/ifl.deps.json
+/home/eddyjr/Documentos/Clase 27.08.2025/ifl/bin/Debug/net8.0/ifl.runtimeconfig.json
+/home/eddyjr/Documentos/Clase 27.08.2025/ifl/bin/Debug/net8.0/ifl.dll
+/home/eddyjr/Documentos/Clase 27.08.2025/ifl/bin/Debug/net8.0/ifl.pdb
+/home/eddyjr/Documentos/Clase 27.08.2025/ifl/obj/Debug/net8.0/ifl.GeneratedMSBuildEditorConfig.editorconfig
+/home/eddyjr/Documentos/Clase 27.08.2025/ifl/obj/Debug/net8.0/ifl.AssemblyInfoInputs.cache
+/home/eddyjr/Documentos/Clase 27.08.2025/ifl/obj/Debug/net8.0/ifl.AssemblyInfo.cs
+/home/eddyjr/Documentos/Clase 27.08.2025/ifl/obj/Debug/net8.0/ifl.csproj.CoreCompileInputs.cache
+/home/eddyjr/Documentos/Clase 27.08.2025/ifl/obj/Debug/net8.0/ifl.dll
+/home/eddyjr/Documentos/Clase 27.08.2025/ifl/obj/Debug/net8.0/refint/ifl.dll
+/home/eddyjr/Documentos/Clase 27.08.2025/ifl/obj/Debug/net8.0/ifl.pdb
+/home/eddyjr/Documentos/Clase 27.08.2025/ifl/obj/Debug/net8.0/ifl.genruntimeconfig.cache
+/home/eddyjr/Documentos/Clase 27.08.2025/ifl/obj/Debug/net8.0/ref/ifl.dll
